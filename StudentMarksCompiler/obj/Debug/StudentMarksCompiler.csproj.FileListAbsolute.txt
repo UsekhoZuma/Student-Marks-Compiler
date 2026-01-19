@@ -1,0 +1,14 @@
+C:\Users\CASH\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\bin\Debug\StudentMarksCompiler.exe.config
+C:\Users\CASH\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\bin\Debug\StudentMarksCompiler.exe
+C:\Users\CASH\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\bin\Debug\StudentMarksCompiler.pdb
+C:\Users\CASH\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.csproj.AssemblyReference.cache
+C:\Users\CASH\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.csproj.CoreCompileInputs.cache
+C:\Users\CASH\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.exe
+C:\Users\CASH\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.pdb
+C:\Users\CASH\OneDrive\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\bin\Debug\StudentMarksCompiler.exe.config
+C:\Users\CASH\OneDrive\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\bin\Debug\StudentMarksCompiler.exe
+C:\Users\CASH\OneDrive\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\bin\Debug\StudentMarksCompiler.pdb
+C:\Users\CASH\OneDrive\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.csproj.AssemblyReference.cache
+C:\Users\CASH\OneDrive\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.csproj.CoreCompileInputs.cache
+C:\Users\CASH\OneDrive\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.exe
+C:\Users\CASH\OneDrive\Documents\CSIS 1614\Code\StudentMarksCompiler\StudentMarksCompiler\obj\Debug\StudentMarksCompiler.pdb
